@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://hszhoushen.github.io/sitemap.xml

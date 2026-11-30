@@ -24,7 +24,7 @@ window.PAPERS_DATA = {
       year: '2026',
       figure: 'assets/papers/humanoid-towing-framework.png',
       links: {
-        paper: '',
+        paper: 'assets/papers/humanoid-towing-preprint.pdf',
         video: 'assets/videos/humanoid-towing-demo.mp4',
         code: '',
         dataset: ''
