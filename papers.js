@@ -41,6 +41,8 @@ window.PAPERS_DATA = {
       links: {
         paper: 'assets/papers/trr-preprint.pdf',
         video: 'assets/videos/trr-visuotactile-demo.mp4',
+        project: 'projects/trr/',
+        projectZh: 'projects/trr/index-zh.html',
         code: '',
         dataset: ''
       }

@@ -187,7 +187,7 @@ const renderPapers = (listId, items) => {
       links.appendChild(createLink(labels.video, linkData.video));
     }
     if (Object.prototype.hasOwnProperty.call(linkData, 'project')) {
-      links.appendChild(createLink(labels.project, linkData.project));
+      links.appendChild(createLink(labels.project, (isZh && linkData.projectZh) || linkData.project));
     }
     if (Object.prototype.hasOwnProperty.call(linkData, 'cover')) {
       links.appendChild(createLink(labels.cover, linkData.cover));
