@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Explicit Stair Geometry Conditioning | Project Page</title>
+    <meta
+      name="description"
+      content="Project page for Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion, with paper links and robot stair-climbing videos."
+    />
+    <link rel="canonical" href="https://hszhoushen.github.io/projects/stair-geometry/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion" />
+    <meta
+      property="og:description"
+      content="A project page with paper links and robot stair-climbing demonstrations."
+    />
+    <meta property="og:url" content="https://hszhoushen.github.io/projects/stair-geometry/" />
+    <meta property="og:image" content="https://hszhoushen.github.io/assets/papers/arxiv-stair-geometry.png" />
+    <link rel="stylesheet" href="../../styles.css?v=20260516a" />
+  </head>
+  <body class="project-page">
+    <div class="bg-layer" aria-hidden="true"></div>
+    <header class="project-header">
+      <a class="project-home" href="../../">Liguang Zhou</a>
+      <nav>
+        <a href="../../#publications">Publications</a>
+        <a href="../../#projects">Projects</a>
+        <a href="https://arxiv.org/abs/2605.09944" target="_blank" rel="noopener">Paper</a>
+      </nav>
+    </header>
+
+    <main class="project-shell">
+      <section class="project-hero-card">
+        <p class="eyebrow">Humanoid Locomotion · Stair Climbing</p>
+        <h1>Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion</h1>
+        <p class="project-authors">
+          Jianguo Zhang, Wentai Xu, Shusheng Ye, Yuxiang He, Weimin Qi, Qinbo Sun,
+          Ning Ding, <strong>Liguang Zhou</strong>
+        </p>
+        <div class="project-actions">
+          <a class="button" href="https://arxiv.org/abs/2605.09944" target="_blank" rel="noopener">Paper</a>
+          <a class="button button-ghost" href="../../assets/papers/arxiv-stair-geometry.png" target="_blank" rel="noopener">Teaser</a>
+        </div>
+      </section>
+
+      <section class="project-teaser-card">
+        <img src="../../assets/papers/arxiv-stair-geometry.png" alt="Teaser for explicit stair geometry conditioning" />
+      </section>
+
+      <section class="project-section">
+        <h2>Abstract</h2>
+        <p>
+          Robust humanoid stair climbing remains challenging due to geometric discontinuities,
+          sensitivity to step height variations, and perception uncertainty in real-world
+          environments. Existing learning-based locomotion policies often rely on implicit
+          terrain representations or blind proprioceptive feedback, limiting their ability to
+          generalize across varying stair geometries and to anticipate required gait adjustments.
+          This paper proposes an explicit stair geometry conditioning framework for robust
+          humanoid stair climbing. Instead of encoding terrain as high-dimensional latent
+          features, we extract a compact set of interpretable geometric parameters, including
+          step height, step depth, and current yaw angle relative to the robot heading. These
+          explicit stair parameters directly condition a Proximal Policy Optimization
+          (PPO)-based locomotion policy, enabling proactive modulation of swing-foot clearance
+          and stride characteristics according to stair structure. Simulation experiments
+          demonstrate improved generalization across unseen stair heights beyond the training
+          distribution. Real-world experiments on the Unitree G1 humanoid validate reliable
+          indoor and outdoor stair traversal. In challenging outdoor scenarios, the robot
+          successfully ascends 33 consecutive steps without failure, demonstrating robustness
+          and practical deployability.
+        </p>
+      </section>
+
+      <section class="project-section">
+        <h2>Video Demonstrations</h2>
+        <div class="video-grid">
+          <article class="video-card">
+            <video controls muted playsinline preload="metadata">
+              <source src="../../assets/videos/stair-geometry-front-1.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <h3>Front View 1</h3>
+            <p>Front-view stair traversal showing gait stability and body posture during ascent.</p>
+          </article>
+          <article class="video-card">
+            <video controls muted playsinline preload="metadata">
+              <source src="../../assets/videos/stair-geometry-front-2.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <h3>Front View 2</h3>
+            <p>Additional front-view demonstration under a similar stair-climbing setup.</p>
+          </article>
+          <article class="video-card">
+            <video controls muted playsinline preload="metadata">
+              <source src="../../assets/videos/stair-geometry-demo-1.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <h3>Side View 1</h3>
+            <p>Side-view humanoid locomotion over stair-like terrain with explicit geometric conditioning.</p>
+          </article>
+          <article class="video-card">
+            <video controls muted playsinline preload="metadata">
+              <source src="../../assets/videos/stair-geometry-demo-2.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <h3>Side View 2</h3>
+            <p>Additional side-view stair traversal demonstration for robustness evaluation.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="project-section project-columns">
+        <article>
+          <h2>Highlights</h2>
+          <ul>
+            <li>Explicit stair geometry is used as a policy condition.</li>
+            <li>The formulation targets robust humanoid locomotion on structured terrain.</li>
+            <li>Video demonstrations show stair traversal behavior in deployment-like settings.</li>
+          </ul>
+        </article>
+        <article>
+          <h2>Citation</h2>
+          <pre><code>@article{zhang2026stairgeometry,
+  title={Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion},
+  author={Zhang, Jianguo and Xu, Wentai and Ye, Shusheng and He, Yuxiang and Qi, Weimin and Sun, Qinbo and Ding, Ning and Zhou, Liguang},
+  journal={arXiv preprint arXiv:2605.09944},
+  year={2026}
+}</code></pre>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
