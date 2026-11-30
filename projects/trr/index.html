@@ -23,6 +23,7 @@
         <a href="../../#projects">Projects</a>
         <a href="#method">Method</a>
         <a href="#evaluation">Evaluation</a>
+        <a href="#demos">Demos</a>
         <a href="index-zh.html" lang="zh-CN">中文</a>
       </nav>
     </header>
@@ -49,6 +50,51 @@
       <section class="project-section" id="evaluation">
         <h2>Evaluation</h2>
         <p>The study evaluates TRR on nine ManiFeel simulation tasks and five real-robot tasks on UR5 with a Linker Hand L20. The reported simulation average rises from 58% to 64% against the force-field diffusion policy baseline. The project figure shows the real-robot comparisons for Diffusion Policy, ACT and ViTacFormer.</p>
+      </section>
+      <section class="project-section" id="demos" aria-labelledby="demos-title">
+        <h2 id="demos-title">Demonstrations</h2>
+        <div class="video-grid">
+          <article class="video-card">
+            <video controls playsinline preload="none" width="1920" height="1080"
+              style="height: auto; aspect-ratio: 16 / 9;"
+              poster="../../assets/videos/trr/simulation.jpg" aria-label="Simulation demonstrations">
+              <source src="../../assets/videos/trr/simulation.mp4" type="video/mp4" />
+              <a href="../../assets/videos/trr/simulation.mp4">Open video</a>
+            </video>
+            <h3>Simulation demonstrations</h3>
+            <p>Nine ManiFeel tasks covering insertion, screwing, and exploration.</p>
+          </article>
+          <article class="video-card">
+            <video controls playsinline preload="none" width="1920" height="1080"
+              style="height: auto; aspect-ratio: 16 / 9;"
+              poster="../../assets/videos/trr/flip-comparison.jpg" aria-label="Real-world flip comparison">
+              <source src="../../assets/videos/trr/flip-comparison.mp4" type="video/mp4" />
+              <a href="../../assets/videos/trr/flip-comparison.mp4">Open video</a>
+            </video>
+            <h3>Real-world flip comparison</h3>
+            <p>Diffusion Policy, ACT, and ViTacFormer, each with its baseline and TRR variant.</p>
+          </article>
+          <article class="video-card">
+            <video controls playsinline preload="none" width="1920" height="1080"
+              style="height: auto; aspect-ratio: 16 / 9;"
+              poster="../../assets/videos/trr/real-robot.jpg" aria-label="Real-robot demonstrations">
+              <source src="../../assets/videos/trr/real-robot.mp4" type="video/mp4" />
+              <a href="../../assets/videos/trr/real-robot.mp4">Open video</a>
+            </video>
+            <h3>Real-robot demonstrations</h3>
+            <p>Insertion, drawer pulling, rotation, and flip-and-press with ViTacFormer + TRR.</p>
+          </article>
+          <article class="video-card">
+            <video controls playsinline preload="none" width="1920" height="1080"
+              style="height: auto; aspect-ratio: 16 / 9;"
+              poster="../../assets/videos/trr/tactile-regime.jpg" aria-label="Tactile-regime inference">
+              <source src="../../assets/videos/trr/tactile-regime.mp4" type="video/mp4" />
+              <a href="../../assets/videos/trr/tactile-regime.mp4">Open video</a>
+            </video>
+            <h3>Tactile-regime inference</h3>
+            <p>Tactile signals and inferred regimes during a flip-and-press rollout.</p>
+          </article>
+        </div>
       </section>
     </main>
   </body>

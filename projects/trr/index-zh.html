@@ -23,6 +23,7 @@
         <a href="../../index-zh.html#projects">项目</a>
         <a href="#method">方法</a>
         <a href="#evaluation">实验</a>
+        <a href="#demos">演示</a>
         <a href="./" lang="en">EN</a>
       </nav>
     </header>
@@ -49,6 +50,51 @@
       <section class="project-section" id="evaluation">
         <h2>实验</h2>
         <p>实验覆盖 ManiFeel 的九个仿真任务，以及 UR5 搭载 Linker Hand L20 的五个真机任务。相较于使用触觉力场的扩散策略基线，仿真平均任务成功率从 58% 提升到 64%。项目图展示了 Diffusion Policy、ACT 和 ViTacFormer 在真机上的对照。</p>
+      </section>
+      <section class="project-section" id="demos" aria-labelledby="demos-title">
+        <h2 id="demos-title">实验演示</h2>
+        <div class="video-grid">
+          <article class="video-card">
+            <video controls playsinline preload="none" width="1920" height="1080"
+              style="height: auto; aspect-ratio: 16 / 9;"
+              poster="../../assets/videos/trr/simulation.jpg" aria-label="仿真演示">
+              <source src="../../assets/videos/trr/simulation.mp4" type="video/mp4" />
+              <a href="../../assets/videos/trr/simulation.mp4">打开视频</a>
+            </video>
+            <h3>仿真演示</h3>
+            <p>九项 ManiFeel 任务，涵盖插入、旋拧和探索。</p>
+          </article>
+          <article class="video-card">
+            <video controls playsinline preload="none" width="1920" height="1080"
+              style="height: auto; aspect-ratio: 16 / 9;"
+              poster="../../assets/videos/trr/flip-comparison.jpg" aria-label="真机翻转对比">
+              <source src="../../assets/videos/trr/flip-comparison.mp4" type="video/mp4" />
+              <a href="../../assets/videos/trr/flip-comparison.mp4">打开视频</a>
+            </video>
+            <h3>真机翻转对比</h3>
+            <p>展示 Diffusion Policy、ACT 和 ViTacFormer 加入 TRR 前后的翻转表现。</p>
+          </article>
+          <article class="video-card">
+            <video controls playsinline preload="none" width="1920" height="1080"
+              style="height: auto; aspect-ratio: 16 / 9;"
+              poster="../../assets/videos/trr/real-robot.jpg" aria-label="真机操作演示">
+              <source src="../../assets/videos/trr/real-robot.mp4" type="video/mp4" />
+              <a href="../../assets/videos/trr/real-robot.mp4">打开视频</a>
+            </video>
+            <h3>真机操作演示</h3>
+            <p>ViTacFormer + TRR 完成插入、拉抽屉、旋转以及翻转后按压。</p>
+          </article>
+          <article class="video-card">
+            <video controls playsinline preload="none" width="1920" height="1080"
+              style="height: auto; aspect-ratio: 16 / 9;"
+              poster="../../assets/videos/trr/tactile-regime.jpg" aria-label="触觉状态推断">
+              <source src="../../assets/videos/trr/tactile-regime.mp4" type="video/mp4" />
+              <a href="../../assets/videos/trr/tactile-regime.mp4">打开视频</a>
+            </video>
+            <h3>触觉状态推断</h3>
+            <p>展示翻转后按压过程中的触觉信号和推断状态。</p>
+          </article>
+        </div>
       </section>
     </main>
   </body>
