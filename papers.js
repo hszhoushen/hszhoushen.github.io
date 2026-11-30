@@ -17,6 +17,7 @@ window.PAPERS_DATA = {
     },
     {
       title: 'Implicit Dynamics Estimation for Humanoid Towing under Varying Loads',
+      featured: true,
       authorRole: 'co-corresponding',
       authors: 'Feier Wang*, Changgeng Sun*, Wanglong Xia, Liguang Zhou, Tin Lun Lam',
       venue: 'Manuscript under review',
@@ -32,6 +33,7 @@ window.PAPERS_DATA = {
     },
     {
       title: 'TRR: Label-Free Tactile-Regime Routing with Residual Policy Branches for Contact-Rich Visuotactile Manipulation',
+      featured: true,
       authorRole: 'co-first',
       authors: 'Junhong Ye*, Liguang Zhou*, Yunxun Luo, Junliang Li, Yongquan Chen',
       venue: 'Manuscript under review',
