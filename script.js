@@ -47,8 +47,8 @@ const createLink = (label, url) => {
 const publicationLinkLabels = () => {
   const isZh = document.documentElement.lang.toLowerCase().startsWith('zh');
   return isZh
-    ? { paper: '论文', project: '项目主页', cover: '封面', code: '代码', dataset: '数据集', figure: '查看论文配图', close: '关闭' }
-    : { paper: 'Paper', project: 'Project Page', cover: 'Cover', code: 'Code', dataset: 'Dataset', figure: 'View figure', close: 'Close' };
+    ? { paper: '论文', video: '视频', project: '项目主页', cover: '封面', code: '代码', dataset: '数据集', figure: '查看论文配图', close: '关闭' }
+    : { paper: 'Paper', video: 'Video', project: 'Project Page', cover: 'Cover', code: 'Code', dataset: 'Dataset', figure: 'View figure', close: 'Close' };
 };
 
 let publicationFigureDialog;
@@ -183,6 +183,9 @@ const renderPapers = (listId, items) => {
     links.className = 'pub-links';
     const linkData = paper.links || {};
     links.appendChild(createLink(labels.paper, linkData.paper));
+    if (linkData.video) {
+      links.appendChild(createLink(labels.video, linkData.video));
+    }
     if (Object.prototype.hasOwnProperty.call(linkData, 'project')) {
       links.appendChild(createLink(labels.project, linkData.project));
     }

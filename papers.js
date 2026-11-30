@@ -25,6 +25,7 @@ window.PAPERS_DATA = {
       figure: 'assets/papers/humanoid-towing-framework.png',
       links: {
         paper: '',
+        video: 'assets/videos/humanoid-towing-demo.mp4',
         code: '',
         dataset: ''
       }
