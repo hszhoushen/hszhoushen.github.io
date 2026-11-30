@@ -584,7 +584,7 @@ select {
 
 .research-paths {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px;
   margin-top: 26px;
   padding-top: 20px;
@@ -1512,13 +1512,14 @@ select {
 }
 
 .project-teaser-card {
-  margin-top: 22px;
+  margin: 22px 0 0;
   overflow: hidden;
 }
 
 .project-teaser-card img {
   display: block;
   width: 100%;
+  height: auto;
 }
 
 .project-section {
