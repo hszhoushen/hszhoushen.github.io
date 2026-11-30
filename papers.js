@@ -39,7 +39,8 @@ window.PAPERS_DATA = {
       year: '2026',
       figure: 'assets/papers/trr-visuotactile-framework.png',
       links: {
-        paper: '',
+        paper: 'assets/papers/trr-preprint.pdf',
+        video: 'assets/videos/trr-visuotactile-demo.mp4',
         code: '',
         dataset: ''
       }
