@@ -5,7 +5,8 @@ window.PAPERS_DATA = {
       authors: 'Changgeng Sun, Sifan Zhou, Yuhang Wang, Fengyu Yang, Liguang Zhou, Tin Lun Lam',
       venue: 'Manuscript under review',
       venueZh: '在投稿件',
-      year: '2026'
+      year: '2026',
+      figure: 'assets/papers/fgatrack-figure1.png'
     },
     {
       title: 'Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion',
