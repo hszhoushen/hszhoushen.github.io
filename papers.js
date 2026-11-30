@@ -1,6 +1,13 @@
 window.PAPERS_DATA = {
   preprints: [
     {
+      title: 'FGATrack: Flow-Guided Temporal Feature Alignment for 3D Single Object Tracking',
+      authors: 'Changgeng Sun, Sifan Zhou, Yuhang Wang, Fengyu Yang, Liguang Zhou, Tin Lun Lam',
+      venue: 'Manuscript under review',
+      venueZh: '在投稿件',
+      year: '2026'
+    },
+    {
       title: 'Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion',
       featured: true,
       authorRole: 'co-corresponding',
