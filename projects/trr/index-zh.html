@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>触觉状态路由（TRR） | Liguang Zhou</title>
+    <meta name="description" content="TRR 根据近期触觉观测估计当前交互状态，以不同权重将两个动作残差叠加到共享策略上。训练无需人工标注操作阶段边界。" />
+    <link rel="canonical" href="https://hszhoushen.github.io/projects/trr/index-zh.html" />
+    <link rel="alternate" hreflang="en" href="https://hszhoushen.github.io/projects/trr/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://hszhoushen.github.io/projects/trr/index-zh.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="触觉状态路由（TRR） | Liguang Zhou" />
+    <meta property="og:description" content="TRR 根据近期触觉观测估计当前交互状态，以不同权重将两个动作残差叠加到共享策略上。训练无需人工标注操作阶段边界。" />
+    <meta property="og:url" content="https://hszhoushen.github.io/projects/trr/index-zh.html" />
+    <meta property="og:image" content="https://hszhoushen.github.io/assets/papers/trr-visuotactile-framework.png" />
+    <link rel="stylesheet" href="../../styles.css?v=20261005service" />
+  </head>
+  <body class="project-page">
+    <div class="bg-layer" aria-hidden="true"></div>
+    <header class="project-header">
+      <a class="project-home" href="../../index-zh.html">Liguang Zhou</a>
+      <nav>
+        <a href="../../index-zh.html#projects">项目</a>
+        <a href="#method">方法</a>
+        <a href="#evaluation">实验</a>
+        <a href="./" lang="en">EN</a>
+      </nav>
+    </header>
+    <main class="project-shell">
+      <section class="project-hero-card">
+        <p class="eyebrow">视触觉机器人操作</p>
+        <h1>触觉状态路由（TRR）</h1>
+        <p>面向接触丰富操作的无人工阶段标注残差策略</p>
+        <p class="project-authors">Junhong Ye*, <strong>Liguang Zhou</strong>*, Yunxun Luo, Junliang Li, Yongquan Chen</p>
+        <p class="project-authors">* Junhong Ye 与 Liguang Zhou 为共同第一作者。</p>
+        <p class="project-authors">稿件在审 · 2026</p>
+      </section>
+      <figure class="project-teaser-card">
+        <a href="../../assets/papers/trr-visuotactile-framework.png"><img src="../../assets/papers/trr-visuotactile-framework.png" alt="TRR 方法、触觉状态示例、真机操作及仿真和真机任务成功率。" width="1728" height="678" /></a>
+      </figure>
+      <section class="project-section" aria-labelledby="overview">
+        <h2 id="overview">项目概览</h2>
+        <p>TRR 根据近期触觉观测估计当前交互状态，以不同权重将两个动作残差叠加到共享策略上。训练无需人工标注操作阶段边界。</p>
+      </section>
+      <section class="project-section" id="method">
+        <h2>方法</h2>
+        <p>两状态隐马尔可夫模型利用当前策略查询时已经获得的触觉观测，估计低触觉活动与高触觉活动的概率。共享分支给出主要动作预测，两条残差分支按状态概率加权修正。</p>
+      </section>
+      <section class="project-section" id="evaluation">
+        <h2>实验</h2>
+        <p>实验覆盖 ManiFeel 的九个仿真任务，以及 UR5 搭载 Linker Hand L20 的五个真机任务。相较于使用触觉力场的扩散策略基线，仿真平均任务成功率从 58% 提升到 64%。项目图展示了 Diffusion Policy、ACT 和 ViTacFormer 在真机上的对照。</p>
+      </section>
+    </main>
+  </body>
+</html>
