@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>变负载下人形机器人牵引的隐式动力学估计 | Liguang Zhou</title>
+    <meta name="description" content="人形机器人利用本体感知历史，在不同坡度和负载下通过柔性牵引绳拖动载荷。" />
+    <link rel="canonical" href="https://hszhoushen.github.io/projects/humanoid-towing/index-zh.html" />
+    <link rel="alternate" hreflang="en" href="https://hszhoushen.github.io/projects/humanoid-towing/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://hszhoushen.github.io/projects/humanoid-towing/index-zh.html" />
+    <meta property="og:title" content="变负载下人形机器人牵引的隐式动力学估计" />
+    <meta property="og:description" content="人形机器人利用本体感知历史，在不同坡度和负载下通过柔性牵引绳拖动载荷。" />
+    <meta property="og:url" content="https://hszhoushen.github.io/projects/humanoid-towing/index-zh.html" />
+    <meta property="og:image" content="https://hszhoushen.github.io/assets/papers/humanoid-towing-framework.png" />
+    <link rel="stylesheet" href="../../styles.css?v=20261005service" />
+  </head>
+  <body class="project-page">
+    <div class="bg-layer" aria-hidden="true"></div>
+    <header class="project-header">
+      <a class="project-home" href="../../index-zh.html">周立广</a>
+      <nav>
+        <a href="../../index-zh.html#preprints">预印本</a>
+        <a href="#method">方法</a>
+        <a href="#demo">演示</a>
+        <a href="./" lang="en">EN</a>
+      </nav>
+    </header>
+    <main class="project-shell">
+      <section class="project-hero-card">
+        <h1>变负载下人形机器人牵引的隐式动力学估计</h1>
+        <p lang="en">Implicit Dynamics Estimation for Humanoid Towing under Varying Loads</p>
+        <p>人形机器人利用本体感知历史，在不同坡度和负载下通过柔性牵引绳拖动载荷。</p>
+        <p class="project-authors">Feier Wang*, Changgeng Sun*, Wanglong Xia, <strong>Liguang Zhou</strong>, Tin Lun Lam</p>
+        <p class="project-authors">* 共同第一作者 · 在投稿件 · 2026</p>
+        <div class="cta">
+          <a class="button" href="../../assets/papers/humanoid-towing-preprint.pdf">论文 PDF</a>
+          <a class="button" href="#demo">演示视频</a>
+        </div>
+      </section>
+      <figure class="project-teaser-card">
+        <a href="../../assets/papers/humanoid-towing-framework.png"><img src="../../assets/papers/humanoid-towing-framework.png" width="1360" height="704" alt="教师策略、学生策略与部署框架图" /></a>
+      </figure>
+      <section class="project-section" id="method">
+        <h2>方法概览</h2>
+        <p>教师策略在仿真训练中使用特权信息。学生策略通过潜在表征和动作蒸馏学习，再用 PPO 微调。部署时，学生策略仅使用本体感知历史，无需直接观测拖车或牵引绳状态。</p>
+      </section>
+      <section class="project-section" id="demo">
+        <h2>演示视频</h2>
+        <div class="video-card">
+          <video controls playsinline preload="none" aria-label="演示视频" style="aspect-ratio: 16 / 9;">
+            <source src="../../assets/videos/humanoid-towing-demo.mp4" type="video/mp4" />
+          </video>
+          <p>视频包括仿真和真机牵引演示。 <a href="../../assets/videos/humanoid-towing-demo.mp4">直接打开视频</a></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

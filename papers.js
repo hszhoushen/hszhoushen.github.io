@@ -35,6 +35,8 @@ window.PAPERS_DATA = {
       links: {
         paper: 'assets/papers/humanoid-towing-preprint.pdf',
         video: 'assets/videos/humanoid-towing-demo.mp4',
+        project: 'projects/humanoid-towing/',
+        projectZh: 'projects/humanoid-towing/index-zh.html',
         code: '',
         dataset: ''
       }

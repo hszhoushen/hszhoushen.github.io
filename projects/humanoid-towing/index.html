@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Implicit Dynamics Estimation for Humanoid Towing under Varying Loads | Liguang Zhou</title>
+    <meta name="description" content="A humanoid uses proprioceptive history to tow a load through a flexible tether across varying slopes and loads." />
+    <link rel="canonical" href="https://hszhoushen.github.io/projects/humanoid-towing/" />
+    <link rel="alternate" hreflang="en" href="https://hszhoushen.github.io/projects/humanoid-towing/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://hszhoushen.github.io/projects/humanoid-towing/index-zh.html" />
+    <meta property="og:title" content="Implicit Dynamics Estimation for Humanoid Towing under Varying Loads" />
+    <meta property="og:description" content="A humanoid uses proprioceptive history to tow a load through a flexible tether across varying slopes and loads." />
+    <meta property="og:url" content="https://hszhoushen.github.io/projects/humanoid-towing/" />
+    <meta property="og:image" content="https://hszhoushen.github.io/assets/papers/humanoid-towing-framework.png" />
+    <link rel="stylesheet" href="../../styles.css?v=20261005service" />
+  </head>
+  <body class="project-page">
+    <div class="bg-layer" aria-hidden="true"></div>
+    <header class="project-header">
+      <a class="project-home" href="../../">Liguang Zhou</a>
+      <nav>
+        <a href="../../#preprints">Preprints</a>
+        <a href="#method">Method</a>
+        <a href="#demo">Demo</a>
+        <a href="index-zh.html" lang="zh-CN">中文</a>
+      </nav>
+    </header>
+    <main class="project-shell">
+      <section class="project-hero-card">
+        <h1>Implicit Dynamics Estimation for Humanoid Towing under Varying Loads</h1>
+        <p>A humanoid uses proprioceptive history to tow a load through a flexible tether across varying slopes and loads.</p>
+        <p class="project-authors">Feier Wang*, Changgeng Sun*, Wanglong Xia, <strong>Liguang Zhou</strong>, Tin Lun Lam</p>
+        <p class="project-authors">* Equal contribution · Manuscript under review · 2026</p>
+        <div class="cta">
+          <a class="button" href="../../assets/papers/humanoid-towing-preprint.pdf">Paper PDF</a>
+          <a class="button" href="#demo">Demo Video</a>
+        </div>
+      </section>
+      <figure class="project-teaser-card">
+        <a href="../../assets/papers/humanoid-towing-framework.png"><img src="../../assets/papers/humanoid-towing-framework.png" width="1360" height="704" alt="Teacher, student, and deployment framework" /></a>
+      </figure>
+      <section class="project-section" id="method">
+        <h2>Method Overview</h2>
+        <p>The teacher policy uses privileged information during simulation training. The student learns through latent and action distillation, then is fine-tuned with PPO. On the robot, the student uses proprioceptive history without directly observing the trailer or tether.</p>
+      </section>
+      <section class="project-section" id="demo">
+        <h2>Demo Video</h2>
+        <div class="video-card">
+          <video controls playsinline preload="none" aria-label="Demo Video" style="aspect-ratio: 16 / 9;">
+            <source src="../../assets/videos/humanoid-towing-demo.mp4" type="video/mp4" />
+          </video>
+          <p>The video shows towing in simulation and on the real robot. <a href="../../assets/videos/humanoid-towing-demo.mp4">Open video directly</a></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
