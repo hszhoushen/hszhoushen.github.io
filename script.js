@@ -32,14 +32,12 @@ const highlightAuthor = (authors) =>
   authors.replace(/Liguang Zhou/g, '<strong>Liguang Zhou</strong>');
 
 const createLink = (label, url) => {
-  const link = document.createElement(url ? 'a' : 'span');
+  const link = document.createElement('a');
   link.textContent = label;
-  if (url) {
-    link.href = url;
+  link.href = url;
+  if (/^https?:/i.test(url)) {
     link.target = '_blank';
     link.rel = 'noopener';
-  } else {
-    link.setAttribute('aria-disabled', 'true');
   }
   return link;
 };
@@ -182,20 +180,18 @@ const renderPapers = (listId, items) => {
     const links = document.createElement('div');
     links.className = 'pub-links';
     const linkData = paper.links || {};
-    links.appendChild(createLink(labels.paper, linkData.paper));
-    if (linkData.video) {
-      links.appendChild(createLink(labels.video, linkData.video));
+    for (const [key, url] of Object.entries({
+      paper: linkData.paper,
+      project: (isZh && linkData.projectZh) || linkData.project,
+      video: linkData.video,
+      code: linkData.code,
+      dataset: linkData.dataset,
+      cover: linkData.cover
+    })) {
+      if (url) links.appendChild(createLink(labels[key], url));
     }
-    if (Object.prototype.hasOwnProperty.call(linkData, 'project')) {
-      links.appendChild(createLink(labels.project, (isZh && linkData.projectZh) || linkData.project));
-    }
-    if (Object.prototype.hasOwnProperty.call(linkData, 'cover')) {
-      links.appendChild(createLink(labels.cover, linkData.cover));
-    }
-    links.appendChild(createLink(labels.code, linkData.code));
-    links.appendChild(createLink(labels.dataset, linkData.dataset));
-
-    meta.append(title, authors, details, links);
+    meta.append(title, authors, details);
+    if (links.childElementCount) meta.appendChild(links);
 
     entry.appendChild(meta);
     li.appendChild(entry);
@@ -223,36 +219,18 @@ const getAllYears = () => {
 
 const applyPublicationFilters = () => {
   if (!window.PAPERS_DATA) return;
-  const year = publicationState.year;
-  const selectedOnly = publicationState.type === 'featured';
-  const matches = (paper) =>
-    (year === 'all' || String(paper.year) === String(year)) &&
-    (!selectedOnly || paper.featured === true);
-  const preprints = (window.PAPERS_DATA.preprints || []).filter(matches);
-  const journals = (window.PAPERS_DATA.journals || []).filter(matches);
-  const conferences = (window.PAPERS_DATA.conferences || []).filter(matches);
-
-  const preprintCount = renderPapers('pub-preprints', preprints);
-  const journalCount = renderPapers('pub-journals', journals);
-  const confCount = renderPapers('pub-conferences', conferences);
-  const preprintSection = document.getElementById('pub-section-preprints');
-  const journalSection = document.getElementById('pub-section-journals');
-  const confSection = document.getElementById('pub-section-conferences');
-  if (preprintSection) {
-    const show = ['all', 'featured'].includes(publicationState.type) && preprintCount > 0;
-    preprintSection.style.display = show ? '' : 'none';
+  const {type, year} = publicationState;
+  const selectedOnly = type === 'featured';
+  let visibleCount = 0;
+  for (const group of ['preprints', 'journals', 'conferences']) {
+    const include = type === 'all' || selectedOnly || type === group;
+    const items = include ? (window.PAPERS_DATA[group] || []).filter(paper =>
+      (year === 'all' || String(paper.year) === year) && (!selectedOnly || paper.featured === true)
+    ) : [];
+    const count = renderPapers('pub-' + group, items);
+    document.getElementById('pub-section-' + group).hidden = count === 0;
+    visibleCount += count;
   }
-  if (journalSection) {
-    const show = publicationState.type !== 'conferences' && journalCount > 0;
-    journalSection.style.display = show ? '' : 'none';
-  }
-  if (confSection) {
-    const show = publicationState.type !== 'journals' && confCount > 0;
-    confSection.style.display = show ? '' : 'none';
-  }
-  const visibleCount = publicationState.type === 'journals' ? journalCount
-    : publicationState.type === 'conferences' ? confCount
-    : preprintCount + journalCount + confCount;
   const empty = document.getElementById('pub-empty');
   if (empty) empty.hidden = visibleCount > 0;
   const status = document.getElementById('pub-filter-status');
@@ -274,23 +252,54 @@ const initPublicationFilters = () => {
     yearSelect.appendChild(option);
   });
 
-  typeRoot.querySelectorAll('button[data-type]').forEach((btn) => {
+  const buttons = [...typeRoot.querySelectorAll('button[data-type]')];
+  const params = new URLSearchParams(location.search);
+  const initialType = params.get('pub');
+  const isPreprintsHash = () => location.hash === '#preprints' || location.hash === '#pub-section-preprints';
+  publicationState.type = buttons.some(btn => btn.dataset.type === initialType)
+    ? initialType : (isPreprintsHash() ? 'preprints' : 'featured');
+  publicationState.year = years.includes(params.get('year')) ? params.get('year') : 'all';
+  yearSelect.value = publicationState.year;
+
+  const updateButtons = () => {
+    buttons.forEach(btn => {
+      const active = btn.dataset.type === publicationState.type;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+  };
+  const update = () => {
+    updateButtons();
+    applyPublicationFilters();
+    const url = new URL(location.href);
+    url.searchParams.set('pub', publicationState.type);
+    if (publicationState.year === 'all') url.searchParams.delete('year');
+    else url.searchParams.set('year', publicationState.year);
+    history.replaceState(null, '', url);
+  };
+  updateButtons();
+  buttons.forEach((btn) => {
     btn.addEventListener('click', () => {
-      publicationState.type = btn.dataset.type || 'all';
-      typeRoot.querySelectorAll('button[data-type]').forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-pressed', String(active));
-      });
-      applyPublicationFilters();
-      applyReveal();
+      publicationState.type = btn.dataset.type;
+      update();
     });
   });
 
   yearSelect.addEventListener('change', () => {
     publicationState.year = yearSelect.value || 'all';
-    applyPublicationFilters();
-    applyReveal();
+    update();
+  });
+  const showPreprints = () => {
+    publicationState.type = 'preprints';
+    publicationState.year = 'all';
+    yearSelect.value = 'all';
+    update();
+  };
+  window.addEventListener('hashchange', () => {
+    if (isPreprintsHash()) showPreprints();
+  });
+  document.querySelectorAll('a[href="#preprints"]').forEach(link => {
+    link.addEventListener('click', showPreprints);
   });
 };
 
@@ -298,7 +307,6 @@ const initPublications = () => {
   if (!window.PAPERS_DATA) {
     return;
   }
-  renderPapers('manuscript-preprints', window.PAPERS_DATA.preprints || []);
   initPublicationFilters();
   applyPublicationFilters();
   applyReveal();

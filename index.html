@@ -74,7 +74,7 @@
         ]
       }
     </script>
-    <link rel="stylesheet" href="styles.css?v=20261005service" />
+    <link rel="stylesheet" href="styles.css?v=20261201ux" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -102,7 +102,7 @@
         <div class="lang-switch" aria-label="Language">
           <a class="is-current" href="index.html" lang="en" aria-current="page">EN</a>
           <span aria-hidden="true">/</span>
-          <a href="index-zh.html" lang="zh-CN">中文</a>
+          <a href="index-zh.html" lang="zh-CN" data-language-switch>中文</a>
         </div>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
           <span class="nav-toggle-label">Menu</span>
@@ -121,10 +121,8 @@
             <p class="org">Shenzhen Institute of Artificial Intelligence and Robotics for Society</p>
           </div>
           <div class="quick-links">
-            <a href="mailto:zhouliguang@cuhk.edu.cn">Email</a>
             <a href="https://scholar.google.com/citations?user=w7W-a4sAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar</a>
             <a href="https://github.com/hszhoushen" target="_blank" rel="noopener">GitHub</a>
-            <a class="primary-link" href="mailto:zhouliguang@cuhk.edu.cn?subject=Collaboration%20Inquiry">Contact for Collaboration</a>
           </div>
         </section>
       </aside>
@@ -134,7 +132,7 @@
           <div class="intro-grid">
             <div class="intro-copy">
               <p class="intro-eyebrow">Robotics · Embodied AI · Machine Learning</p>
-              <h2 id="intro-title">From structured perception<br />to embodied robotics.</h2>
+              <h2 id="intro-title">From structured perception<br /> to embodied robotics.</h2>
               <p class="intro-summary">I work on robust, deployable systems for embodied motion control, interaction, and object manipulation in real-world environments.</p>
               <div class="intro-links">
                 <a class="intro-primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
@@ -170,45 +168,35 @@
           <div class="cards case-grid">
             <article id="project-locomotion" class="card case-card">
               <figure class="case-media">
-                <video controls muted playsinline preload="none" width="640" height="360"
-                  poster="assets/projects/stair-climbing-poster.jpg" aria-label="Unitree G1 real-robot stair-climbing demonstration">
-                  <source src="assets/projects/stair-climbing-preview.mp4" type="video/mp4" />
-                  Your browser does not support video playback. Visit the project page to view the demonstrations.
-                </video>
-                <figcaption>Real-robot demo · side view<a href="projects/stair-geometry/" target="_blank" rel="noopener">More videos ↗</a></figcaption>
+                <a class="case-feature-link" href="projects/stair-geometry/"><img src="assets/projects/stair-climbing-poster.jpg" alt="Humanoid Stair Climbing" width="640" height="360" loading="lazy" decoding="async" /></a>
               </figure>
               <div class="case-content">
-                <p class="case-kicker">HUMANOID LOCOMOTION · 2026</p>
+                <p class="case-kicker">REAL-ROBOT RESEARCH · 2026</p>
                 <h3>Humanoid Stair Climbing</h3>
-                <p class="case-summary">
-                  Explicit stair geometry conditioning for robust humanoid stair locomotion in simulation and real-world Unitree G1 deployment.
-                </p>
-                <p class="case-evidence"><strong>Reported experiment:</strong> Unitree G1 ascended 33 consecutive outdoor steps without failure.</p>
-                <div class="case-tags">
-                  <span>Humanoid</span>
-                  <span>Locomotion</span>
-                  <span>Real Robot</span>
-                </div>
-                <div class="case-links">
-                  <a href="projects/stair-geometry/" target="_blank" rel="noopener">Project Page</a>
-                  <a href="https://arxiv.org/abs/2605.09944" target="_blank" rel="noopener">Paper</a>
-                  <span aria-disabled="true">Code</span>
-                  <span aria-disabled="true">Dataset</span>
-                </div>
+                <p class="case-summary">Explicit stair geometry conditions the locomotion policy, with Unitree G1 experiments including 33 consecutive outdoor steps.</p>
+                <div class="case-links"><a href="projects/stair-geometry/">Project Page</a></div>
+              </div>
+            </article>
+            <article id="project-towing" class="card case-card">
+              <figure class="case-media">
+                <a class="case-feature-link" href="projects/humanoid-towing/"><img src="assets/projects/towing-preview.jpg" alt="Humanoid Towing under Varying Loads" width="640" height="360" loading="lazy" decoding="async" /></a>
+              </figure>
+              <div class="case-content">
+                <p class="case-kicker">REAL-ROBOT RESEARCH · 2026</p>
+                <h3>Humanoid Towing under Varying Loads</h3>
+                <p class="case-summary">A humanoid uses its proprioceptive history to tow a load without directly observing the trailer or tether.</p>
+                <div class="case-links"><a href="projects/humanoid-towing/">Project Page</a></div>
               </div>
             </article>
             <article id="project-trr" class="card case-card">
               <figure class="case-media">
-                <button class="case-preview" type="button" data-project-figure="assets/papers/trr-visuotactile-framework.png" data-project-title="TRR" aria-haspopup="dialog" aria-label="Enlarge TRR framework"><img src="assets/papers/trr-visuotactile-framework.png" alt="TRR method diagram, examples of tactile regimes, robot interactions, and simulation and real-robot success rates." loading="lazy" decoding="async" width="1728" height="678" /></button>
-                <figcaption>Visuotactile Robot Manipulation</figcaption>
+                <a class="case-feature-link" href="projects/trr/"><img src="assets/videos/trr/real-robot.jpg" alt="Tactile-Regime Routing" width="640" height="360" loading="lazy" decoding="async" /></a>
               </figure>
               <div class="case-content">
+                <p class="case-kicker">REAL-ROBOT RESEARCH · 2026</p>
                 <h3>Tactile-Regime Routing</h3>
-                <p class="case-summary">TRR uses recent tactile observations to estimate the current interaction regime and weight two residual action predictors around a shared policy. It requires no manually annotated phase boundaries.</p>
-                <p class="case-evidence">Manuscript under review · 2026</p>
-                <div class="case-links">
-                  <a href="projects/trr/">Project page ↗</a>
-                </div>
+                <p class="case-summary">Tactile feedback routes residual actions during contact-rich manipulation, without manually labeled stages.</p>
+                <div class="case-links"><a href="projects/trr/">Project Page</a></div>
               </div>
             </article>
             <article id="project-scene-graphs" class="card case-card">
@@ -241,7 +229,6 @@
                     rel="noopener"
                     >Code</a
                   >
-                  <span aria-disabled="true">Dataset</span>
                 </div>
               </div>
             </article>
@@ -273,7 +260,6 @@
                     >Paper</a
                   >
                   <a href="https://github.com/hszhoushen/AGCN" target="_blank" rel="noopener">Code</a>
-                  <span aria-disabled="true">Dataset</span>
                 </div>
               </div>
             </article>
@@ -281,6 +267,7 @@
         </section>
 
         <section id="publications" class="panel">
+          <div id="preprints"></div>
           <h2>Selected Publications</h2>
           <div class="pub-filters">
             <div class="pub-filter-group" id="pub-type-filters">
@@ -288,6 +275,7 @@
               <button type="button" class="pub-filter" data-type="all" aria-pressed="false">All</button>
               <button type="button" class="pub-filter" data-type="journals" aria-pressed="false">Journal</button>
               <button type="button" class="pub-filter" data-type="conferences" aria-pressed="false">Conference</button>
+              <button type="button" class="pub-filter" data-type="preprints" aria-pressed="false">Preprints</button>
             </div>
             <label class="pub-year">
               <span>Year</span>
@@ -302,6 +290,36 @@
             <section class="pub-section" id="pub-section-preprints">
               <h3>Preprints</h3>
               <ol class="pub-list" id="pub-preprints"></ol>
+              <noscript>
+                <ul class="pub-list">
+                  <li>
+                    <p>Changgeng Sun, Sifan Zhou, Yuhang Wang, Fengyu Yang, <strong>Liguang Zhou</strong>, Tin Lun Lam.
+                      “FGATrack: Flow-Guided Temporal Feature Alignment for 3D Single Object Tracking”. 2026. Manuscript under review.</p>
+                  </li>
+                  <li>
+                    <span>1</span>
+                    <p>
+                      Jianguo Zhang, Wentai Xu, Shusheng Ye, Yuxiang He, Weimin Qi, Qinbo Sun,
+                      Ning Ding, <strong>Liguang Zhou</strong>.
+                      “<a href="https://arxiv.org/abs/2605.09944" target="_blank" rel="noopener">Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion</a>”. arXiv, 2026.
+                    </p>
+                  </li>
+                  <li>
+                    <span>2</span>
+                    <p>
+                      Feier Wang*, Changgeng Sun*, Wanglong Xia, <strong>Liguang Zhou</strong>, Tin Lun Lam.
+                      “Implicit Dynamics Estimation for Humanoid Towing under Varying Loads”. 2026. Manuscript under review. <a href="projects/humanoid-towing/">Project Page</a>
+                    </p>
+                  </li>
+                  <li>
+                    <span>3</span>
+                    <p>
+                      Junhong Ye*, <strong>Liguang Zhou</strong>*, Yunxun Luo, Junliang Li, Yongquan Chen.
+                      “TRR: Label-Free Tactile-Regime Routing with Residual Policy Branches for Contact-Rich Visuotactile Manipulation”. 2026. Manuscript under review. <a href="projects/trr/">Project page</a>
+                    </p>
+                  </li>
+                </ul>
+              </noscript>
             </section>
             <section class="pub-section" id="pub-section-journals">
               <h3>Journals</h3>
@@ -312,9 +330,7 @@
               <ol class="pub-list" id="pub-conferences"></ol>
             </section>
           </div>
-          <p class="pub-note">
-            For the complete publication list, please visit Google Scholar.
-          </p>
+          <p class="pub-note">* Equal contribution.</p>
         </section>
 
         <section id="news" class="panel">
@@ -469,39 +485,6 @@
           </ul>
         </section>
 
-        <section id="preprints" class="panel" data-reveal>
-          <h2>Manuscripts in Preprints</h2>
-          <ul class="pub-list" id="manuscript-preprints">
-            <li>
-              <p>Changgeng Sun, Sifan Zhou, Yuhang Wang, Fengyu Yang, <strong>Liguang Zhou</strong>, Tin Lun Lam.
-                “FGATrack: Flow-Guided Temporal Feature Alignment for 3D Single Object Tracking”. 2026. Manuscript under review.</p>
-            </li>
-            <li>
-              <span>1</span>
-              <p>
-                Jianguo Zhang, Wentai Xu, Shusheng Ye, Yuxiang He, Weimin Qi, Qinbo Sun,
-                Ning Ding, <strong>Liguang Zhou</strong>.
-                “<a href="https://arxiv.org/abs/2605.09944" target="_blank" rel="noopener">Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion</a>”. arXiv, 2026.
-              </p>
-            </li>
-            <li>
-              <span>2</span>
-              <p>
-                Feier Wang*, Changgeng Sun*, Wanglong Xia, <strong>Liguang Zhou</strong>, Tin Lun Lam.
-                “Implicit Dynamics Estimation for Humanoid Towing under Varying Loads”. 2026. Manuscript under review. <a href="projects/humanoid-towing/">Project Page</a>
-              </p>
-            </li>
-            <li>
-              <span>3</span>
-              <p>
-                Junhong Ye*, <strong>Liguang Zhou</strong>*, Yunxun Luo, Junliang Li, Yongquan Chen.
-                “TRR: Label-Free Tactile-Regime Routing with Residual Policy Branches for Contact-Rich Visuotactile Manipulation”. 2026. Manuscript under review. <a href="projects/trr/">Project page</a>
-              </p>
-            </li>
-          </ul>
-          <p class="pub-note">* Equal contribution.</p>
-        </section>
-
         <section id="openings" class="panel" data-reveal>
           <h2>Openings</h2>
           <p>
@@ -537,10 +520,11 @@
 
     <footer class="footer">
       <p>© 2026 Liguang Zhou. Built with a minimal research profile layout.</p>
-      <p class="last-updated">Last updated: 2026-10</p>
+      <p class="last-updated">Last updated: 2026-12</p>
     </footer>
 
     <script src="papers.js?v=20261201towingproject"></script>
-    <script src="script.js?v=20261130trrproject"></script>
+    <script src="script.js?v=20261201ux"></script>
+    <script src="page-ui.js?v=20261201ux"></script>
   </body>
 </html>

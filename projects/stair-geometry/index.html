@@ -17,17 +17,12 @@
     />
     <meta property="og:url" content="https://hszhoushen.github.io/projects/stair-geometry/" />
     <meta property="og:image" content="https://hszhoushen.github.io/assets/papers/arxiv-stair-geometry.png" />
-    <link rel="stylesheet" href="../../styles.css?v=20260516a" />
+    <link rel="stylesheet" href="../../styles.css?v=20261201ux" />
   </head>
   <body class="project-page">
     <div class="bg-layer" aria-hidden="true"></div>
     <header class="project-header">
-      <a class="project-home" href="../../">Liguang Zhou</a>
-      <nav>
-        <a href="../../#publications">Publications</a>
-        <a href="../../#projects">Projects</a>
-        <a href="https://arxiv.org/abs/2605.09944" target="_blank" rel="noopener">Paper</a>
-      </nav>
+      <a class="project-home" href="../../#projects">Back to projects</a>
     </header>
 
     <main class="project-shell">
@@ -42,13 +37,18 @@
           <a class="button" href="https://arxiv.org/abs/2605.09944" target="_blank" rel="noopener">Paper</a>
           <a class="button button-ghost" href="../../assets/papers/arxiv-stair-geometry.png" target="_blank" rel="noopener">Teaser</a>
         </div>
+        <nav class="project-jump" aria-label="On this page">
+          <a href="#abstract">Abstract</a>
+          <a href="#videos">Demos</a>
+          <a href="#citation">Citation</a>
+        </nav>
       </section>
 
       <section class="project-teaser-card">
         <img src="../../assets/papers/arxiv-stair-geometry.png" alt="Teaser for explicit stair geometry conditioning" />
       </section>
 
-      <section class="project-section">
+      <section class="project-section" id="abstract">
         <h2>Abstract</h2>
         <p>
           Robust humanoid stair climbing remains challenging due to geometric discontinuities,
@@ -71,7 +71,7 @@
         </p>
       </section>
 
-      <section class="project-section">
+      <section class="project-section" id="videos">
         <h2>Video Demonstrations</h2>
         <div class="video-grid">
           <article class="video-card">
@@ -109,7 +109,7 @@
         </div>
       </section>
 
-      <section class="project-section project-columns">
+      <section class="project-section project-columns" id="citation">
         <article>
           <h2>Highlights</h2>
           <ul>
@@ -120,7 +120,9 @@
         </article>
         <article>
           <h2>Citation</h2>
-          <pre><code>@article{zhang2026stairgeometry,
+          <button type="button" id="copy-citation" class="button button-ghost" hidden>Copy citation</button>
+          <span id="citation-status" role="status"></span>
+          <pre><code id="citation-text">@article{zhang2026stairgeometry,
   title={Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion},
   author={Zhang, Jianguo and Xu, Wentai and Ye, Shusheng and He, Yuxiang and Qi, Weimin and Sun, Qinbo and Ding, Ning and Zhou, Liguang},
   journal={arXiv preprint arXiv:2605.09944},
@@ -129,5 +131,6 @@
         </article>
       </section>
     </main>
+    <script src="../../page-ui.js?v=20261201ux"></script>
   </body>
 </html>

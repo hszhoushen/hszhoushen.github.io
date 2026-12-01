@@ -75,7 +75,7 @@
         ]
       }
     </script>
-    <link rel="stylesheet" href="styles.css?v=20261005service" />
+    <link rel="stylesheet" href="styles.css?v=20261201ux" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">跳到主要内容</a>
@@ -101,7 +101,7 @@
       </nav>
       <div class="topbar-actions">
         <div class="lang-switch" aria-label="语言">
-          <a href="index.html" lang="en">EN</a>
+          <a href="index.html" lang="en" data-language-switch>EN</a>
           <span aria-hidden="true">/</span>
           <a class="is-current" href="index-zh.html" lang="zh-CN" aria-current="page">中文</a>
         </div>
@@ -122,10 +122,8 @@
             <p class="org">深圳市人工智能与机器人研究院（AIRS）</p>
           </div>
           <div class="quick-links">
-            <a href="mailto:zhouliguang@cuhk.edu.cn">邮箱</a>
             <a href="https://scholar.google.com/citations?user=w7W-a4sAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">谷歌学术</a>
             <a href="https://github.com/hszhoushen" target="_blank" rel="noopener">GitHub</a>
-            <a class="primary-link" href="mailto:zhouliguang@cuhk.edu.cn?subject=%E5%90%88%E4%BD%9C%E5%92%A8%E8%AF%A2">合作联系</a>
           </div>
         </section>
       </aside>
@@ -167,45 +165,35 @@
           <div class="cards case-grid">
             <article id="project-locomotion" class="card case-card">
               <figure class="case-media">
-                <video controls muted playsinline preload="none" width="640" height="360"
-                  poster="assets/projects/stair-climbing-poster.jpg" aria-label="Unitree G1 楼梯行走实机演示">
-                  <source src="assets/projects/stair-climbing-preview.mp4" type="video/mp4" />
-                  您的浏览器不支持视频播放，请访问项目主页查看演示。
-                </video>
-                <figcaption>实机演示 · 侧面视角<a href="projects/stair-geometry/" target="_blank" rel="noopener">更多视频 ↗</a></figcaption>
+                <a class="case-feature-link" href="projects/stair-geometry/"><img src="assets/projects/stair-climbing-poster.jpg" alt="人形机器人楼梯行走" width="640" height="360" loading="lazy" decoding="async" /></a>
               </figure>
               <div class="case-content">
-                <p class="case-kicker">人形机器人运动控制 · 2026</p>
+                <p class="case-kicker">实机研究 · 2026</p>
                 <h3>人形机器人楼梯行走</h3>
-                <p class="case-summary">
-                  显式建模台阶几何条件，提升人形机器人在仿真与 Unitree G1 真实场景中的楼梯行走鲁棒性。
-                </p>
-                <p class="case-evidence"><strong>论文实验：</strong> Unitree G1 在室外连续攀登 33 级台阶，无失败。</p>
-                <div class="case-tags">
-                  <span>人形机器人</span>
-                  <span>运动控制</span>
-                  <span>真实部署</span>
-                </div>
-                <div class="case-links">
-                  <a href="projects/stair-geometry/" target="_blank" rel="noopener">项目主页</a>
-                  <a href="https://arxiv.org/abs/2605.09944" target="_blank" rel="noopener">论文</a>
-                  <span aria-disabled="true">代码</span>
-                  <span aria-disabled="true">数据集</span>
-                </div>
+                <p class="case-summary">用显式台阶几何条件调整运动策略，并在 Unitree G1 上完成连续 33 级室外台阶的实验。</p>
+                <div class="case-links"><a href="projects/stair-geometry/">项目主页</a></div>
+              </div>
+            </article>
+            <article id="project-towing" class="card case-card">
+              <figure class="case-media">
+                <a class="case-feature-link" href="projects/humanoid-towing/index-zh.html"><img src="assets/projects/towing-preview.jpg" alt="变负载下的人形机器人牵引" width="640" height="360" loading="lazy" decoding="async" /></a>
+              </figure>
+              <div class="case-content">
+                <p class="case-kicker">实机研究 · 2026</p>
+                <h3>变负载下的人形机器人牵引</h3>
+                <p class="case-summary">机器人仅用本体感知历史适应负载与坡度变化，实现拖车牵引。</p>
+                <div class="case-links"><a href="projects/humanoid-towing/index-zh.html">项目主页</a></div>
               </div>
             </article>
             <article id="project-trr" class="card case-card">
               <figure class="case-media">
-                <button class="case-preview" type="button" data-project-figure="assets/papers/trr-visuotactile-framework.png" data-project-title="TRR" aria-haspopup="dialog" aria-label="放大 TRR 框架图"><img src="assets/papers/trr-visuotactile-framework.png" alt="TRR 方法、触觉状态示例、真机操作及仿真和真机任务成功率。" loading="lazy" decoding="async" width="1728" height="678" /></button>
-                <figcaption>视触觉机器人操作</figcaption>
+                <a class="case-feature-link" href="projects/trr/index-zh.html"><img src="assets/videos/trr/real-robot.jpg" alt="触觉状态路由（TRR）" width="640" height="360" loading="lazy" decoding="async" /></a>
               </figure>
               <div class="case-content">
+                <p class="case-kicker">实机研究 · 2026</p>
                 <h3>触觉状态路由（TRR）</h3>
-                <p class="case-summary">TRR 根据近期触觉观测估计当前交互状态，以不同权重将两个动作残差叠加到共享策略上。训练无需人工标注操作阶段边界。</p>
-                <p class="case-evidence">稿件在审 · 2026</p>
-                <div class="case-links">
-                  <a href="projects/trr/index-zh.html">项目主页 ↗</a>
-                </div>
+                <p class="case-summary">根据触觉反馈调整残差动作，无需人工标注阶段，支持接触丰富的操作。</p>
+                <div class="case-links"><a href="projects/trr/index-zh.html">项目主页</a></div>
               </div>
             </article>
             <article id="project-scene-graphs" class="card case-card">
@@ -238,7 +226,6 @@
                     rel="noopener"
                     >代码</a
                   >
-                  <span aria-disabled="true">数据集</span>
                 </div>
               </div>
             </article>
@@ -270,7 +257,6 @@
                     >论文</a
                   >
                   <a href="https://github.com/hszhoushen/AGCN" target="_blank" rel="noopener">代码</a>
-                  <span aria-disabled="true">数据集</span>
                 </div>
               </div>
             </article>
@@ -278,6 +264,7 @@
         </section>
 
         <section id="publications" class="panel">
+          <div id="preprints"></div>
           <h2>论文发表</h2>
           <div class="pub-filters">
             <div class="pub-filter-group" id="pub-type-filters">
@@ -285,6 +272,7 @@
               <button type="button" class="pub-filter" data-type="all" aria-pressed="false">全部</button>
               <button type="button" class="pub-filter" data-type="journals" aria-pressed="false">期刊</button>
               <button type="button" class="pub-filter" data-type="conferences" aria-pressed="false">会议</button>
+              <button type="button" class="pub-filter" data-type="preprints" aria-pressed="false">预印本</button>
             </div>
             <label class="pub-year">
               <span>年份</span>
@@ -299,6 +287,36 @@
             <section class="pub-section" id="pub-section-preprints">
               <h3>预印本</h3>
               <ol class="pub-list" id="pub-preprints"></ol>
+              <noscript>
+                <ul class="pub-list">
+                  <li>
+                    <p>Changgeng Sun, Sifan Zhou, Yuhang Wang, Fengyu Yang, <strong>Liguang Zhou</strong>, Tin Lun Lam。
+                      “FGATrack: Flow-Guided Temporal Feature Alignment for 3D Single Object Tracking”。2026，在投稿件。</p>
+                  </li>
+                  <li>
+                    <span>1</span>
+                    <p>
+                      Jianguo Zhang, Wentai Xu, Shusheng Ye, Yuxiang He, Weimin Qi, Qinbo Sun,
+                      Ning Ding, <strong>Liguang Zhou</strong>。
+                      “<a href="https://arxiv.org/abs/2605.09944" target="_blank" rel="noopener">Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion</a>”。arXiv，2026。
+                    </p>
+                  </li>
+                  <li>
+                    <span>2</span>
+                    <p>
+                      Feier Wang*, Changgeng Sun*, Wanglong Xia, <strong>Liguang Zhou</strong>, Tin Lun Lam。
+                      “Implicit Dynamics Estimation for Humanoid Towing under Varying Loads”。2026，在投稿件。 <a href="projects/humanoid-towing/index-zh.html">项目主页</a>
+                    </p>
+                  </li>
+                  <li>
+                    <span>3</span>
+                    <p>
+                      Junhong Ye*, <strong>Liguang Zhou</strong>*, Yunxun Luo, Junliang Li, Yongquan Chen。
+                      “TRR: Label-Free Tactile-Regime Routing with Residual Policy Branches for Contact-Rich Visuotactile Manipulation”。2026，在投稿件。 <a href="projects/trr/index-zh.html">项目主页</a>
+                    </p>
+                  </li>
+                </ul>
+              </noscript>
             </section>
             <section class="pub-section" id="pub-section-journals">
               <h3>期刊论文</h3>
@@ -309,9 +327,7 @@
               <ol class="pub-list" id="pub-conferences"></ol>
             </section>
           </div>
-          <p class="pub-note">
-            完整论文列表请访问 Google Scholar。
-          </p>
+          <p class="pub-note">* 表示共同第一作者。</p>
         </section>
 
         <section id="news" class="panel">
@@ -466,39 +482,6 @@
           </ul>
         </section>
 
-        <section id="preprints" class="panel" data-reveal>
-          <h2>预印本</h2>
-          <ul class="pub-list" id="manuscript-preprints">
-            <li>
-              <p>Changgeng Sun, Sifan Zhou, Yuhang Wang, Fengyu Yang, <strong>Liguang Zhou</strong>, Tin Lun Lam。
-                “FGATrack: Flow-Guided Temporal Feature Alignment for 3D Single Object Tracking”。2026，在投稿件。</p>
-            </li>
-            <li>
-              <span>1</span>
-              <p>
-                Jianguo Zhang, Wentai Xu, Shusheng Ye, Yuxiang He, Weimin Qi, Qinbo Sun,
-                Ning Ding, <strong>Liguang Zhou</strong>。
-                “<a href="https://arxiv.org/abs/2605.09944" target="_blank" rel="noopener">Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion</a>”。arXiv，2026。
-              </p>
-            </li>
-            <li>
-              <span>2</span>
-              <p>
-                Feier Wang*, Changgeng Sun*, Wanglong Xia, <strong>Liguang Zhou</strong>, Tin Lun Lam。
-                “Implicit Dynamics Estimation for Humanoid Towing under Varying Loads”。2026，在投稿件。 <a href="projects/humanoid-towing/index-zh.html">项目主页</a>
-              </p>
-            </li>
-            <li>
-              <span>3</span>
-              <p>
-                Junhong Ye*, <strong>Liguang Zhou</strong>*, Yunxun Luo, Junliang Li, Yongquan Chen。
-                “TRR: Label-Free Tactile-Regime Routing with Residual Policy Branches for Contact-Rich Visuotactile Manipulation”。2026，在投稿件。 <a href="projects/trr/index-zh.html">项目主页</a>
-              </p>
-            </li>
-          </ul>
-          <p class="pub-note">* 表示共同第一作者。</p>
-        </section>
-
         <section id="openings" class="panel" data-reveal>
           <h2>招生与合作</h2>
           <p>
@@ -532,10 +515,11 @@
 
     <footer class="footer">
       <p>© 2026 周立广。个人学术主页。</p>
-      <p class="last-updated">最近更新：2026-10</p>
+      <p class="last-updated">最近更新：2026-12</p>
     </footer>
 
     <script src="papers.js?v=20261201towingproject"></script>
-    <script src="script.js?v=20261130trrproject"></script>
+    <script src="script.js?v=20261201ux"></script>
+    <script src="page-ui.js?v=20261201ux"></script>
   </body>
 </html>
